@@ -1,2 +1,2 @@
-# ab-kids-fun-games.
-Offline educational mini-games for children aged 3–7.
+ ab-kids-fun-games
+Offline educational mini-games for children aged 3–7
